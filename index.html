@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F_M_A_K</title>
+<style>
+body{margin:0;min-height:100vh;color:white;text-align:center;font-family:sans-serif;padding:40px 20px;background:linear-gradient(45deg,#0f0f1a,#003322,#1a0033,#0f0f1a);background-size:300% 300%;animation:bg 8s infinite}
+@keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+h1{color:#00ff88;font-size:44px;text-shadow:0 0 20px #00ff88}
+p{font-size:20px;color:#ddd}
+a,button{display:block;width:80%;max-width:320px;margin:12px auto;padding:15px;font-size:18px;border:none;border-radius:30px;background:#00ff88;color:black;text-decoration:none;font-weight:bold}
+input{padding:12px;font-size:18px;border-radius:15px;border:none;text-align:center;width:70%}
+</style>
+</head>
+<body>
+<h1>F_M_A_K 🔥</h1>
+<p>أهلًا بيك في موقعي، أنا عملته بنفسي على Termux</p>
+
+<a href="https://wa.me/20XXXXXXXXXX">💬 واتساب</a>
+<a href="https://instagram.com/USERNAME">📸 انستجرام</a>
+<a href="https://tiktok.com/@USERNAME">🎵 تيك توك</a>
+
+<h2>🎮 لعبة التخمين</h2>
+<p>أنا اخترت رقم من 1 لـ 10، خمنه</p>
+<input id="g" type="number" placeholder="اكتب رقم">
+<button onclick="play()">خمّن</button>
+<p id="r"></p>
+
+<script>
+let n=Math.floor(Math.random()*10)+1;
+function play(){
+ let v=document.getElementById('g').value;
+ document.getElementById('r').textContent =
+  v==n ? '🎉 صح يا بطل! الرقم كان '+n :
+  v<n ? '⬆️ أكبر من كده' : '⬇️ أصغر من كده';
+ if(v==n) n=Math.floor(Math.random()*10)+1;
+}
+</script>
+</body>
+</html>
